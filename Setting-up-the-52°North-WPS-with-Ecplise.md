@@ -69,7 +69,7 @@ In order to build the WPS, right click on __WPS__ and go to __Run as > Maven ins
 
 ## Test the WPS
 
-Now the WPS is build you maybe like to test if it works. For this you have to run Apache Tomcat and open [localhost:8080/manager/](localhost:8080/manager/). 
+Now the WPS is build you maybe like to test if it works. For this you have to run Apache Tomcat and open __localhost:8080/manager/__. 
 
 ![alt text][TomcatManager]
 
@@ -77,7 +77,7 @@ Go to __Deploy > WAR file to deploy__ and select the __.war__ file in __... > WP
 
 ![alt text][TomcatApplications]
 
-You can now open the WPS by [localhost:8080/52n-wps-webapp-3.6.3-SNAPSHOT/](localhost:8080/52n-wps-webapp-3.6.3-SNAPSHOT/) or whichever path the application have and test it.
+You can now open the WPS by __localhost:8080/52n-wps-webapp-3.6.3-SNAPSHOT/__ or whichever path the application have and test it.
 
 
 
