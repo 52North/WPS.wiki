@@ -1,5 +1,3 @@
-# Setting up the 52°North WPS with Ecplise
-
 In the following you set up the 52°North WPS by clone the source from github, build it with Eclipse and at the end you can test it while run a servlet container such as Tomcat.
 
 
