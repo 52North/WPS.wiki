@@ -1,4 +1,4 @@
-In the following you set up the 52°North WPS by clone the source from github, build it with Eclipse and at the end you can test it while run a servlet container such as Tomcat.
+In the following you set up the 52°North WPS by cloning the source from github, build it with Eclipse and at the end you can test it by runing it in a servlet container such as Tomcat.
 
 
 ## Prerequisities
@@ -12,7 +12,7 @@ You will need to have installed
 
 ## Clone the WPS Git repository
 
-At first you have to clone the WPS Git repository from github to a convencient location to work with it, such as the Eclipse Workspace or somewhere else. To clone you have to open your shell, navigate to the favored location and execute the following command.
+At first you have to clone the WPS Git repository from github to a convenient location to work with it, such as the Eclipse Workspace or somewhere else. To clone you have to open your shell, navigate to the favored location and execute the following command.
 
 ```git clone https://github.com/52North/WPS.git```
 
